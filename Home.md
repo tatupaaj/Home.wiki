@@ -16,4 +16,4 @@ Tämä on harjoitustyön etusivu
 
 * tatupaaj
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
