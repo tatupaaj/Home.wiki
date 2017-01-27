@@ -18,3 +18,4 @@ Tämä on harjoitustyön etusivu
 * Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 * [Sidosryhmä](https://github.com/tatupaaj/Home/blob/master/Untitled%20Diagram.png)
+* [Asiakas profiili 1](https://github.com/tatupaaj/Home/wiki/Herra-WilisHere)
