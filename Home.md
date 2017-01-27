@@ -20,3 +20,4 @@ Tämä on harjoitustyön etusivu
 * [Sidosryhmä](https://github.com/tatupaaj/Home/blob/master/Untitled%20Diagram.png)
 * [Profiili WillIsHere](https://github.com/tatupaaj/Home/wiki/Herra-WilisHere)
 * [Profiili Kekäläinen](https://github.com/tatupaaj/Home/wiki/Keke-Kek%C3%A4l%C3%A4inen)
+* [Profiili Velhola](https://github.com/tatupaaj/Home/wiki/Dille-Velhola)
