@@ -5,12 +5,12 @@
   * Herra WillIsHere
   * Vaikea oppilas, joka tekee vasta viidennellä vuodellaan opinnäytetyön valmiiksi. 
   * VOI VOI hänen kanssaan.
-Hän opiskelee 
 
-  * 
+Hän opiskelee Insinööriksi. 
 
 
-### ryhmä/segmentti:
+
+### ryhmä/segmentti: 
 
 Mahdollinen asiakas
 
