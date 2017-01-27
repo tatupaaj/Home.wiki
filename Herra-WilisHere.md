@@ -12,8 +12,8 @@ Hän opiskelee Insinööriksi.
 
 ### ryhmä/segmentti: 
 
-Mahdollinen asiakas
+Mahdollinen asiakas. Opiskelija, joka arvioi oman työnsä, jos jaksaa...
 
-### Välineet ja vehkeet: 
+### Taustaa: 
 
 Harrastaa jalkapalloa eikä keskity koulun käyntiin. Jalkapallo osa syynä opintojen venymiseen viidennelle vuodelle.
