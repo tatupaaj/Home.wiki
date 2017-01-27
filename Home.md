@@ -18,5 +18,5 @@ Tämä on harjoitustyön etusivu
 * Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 * [Sidosryhmä](https://github.com/tatupaaj/Home/blob/master/Untitled%20Diagram.png)
-* [WillIsHere](https://github.com/tatupaaj/Home/wiki/Herra-WilisHere)
-* [Kekäläinen](https://github.com/tatupaaj/Home/wiki/Keke-Kek%C3%A4l%C3%A4inen)
+* [Profiili WillIsHere](https://github.com/tatupaaj/Home/wiki/Herra-WilisHere)
+* [Profiili Kekäläinen](https://github.com/tatupaaj/Home/wiki/Keke-Kek%C3%A4l%C3%A4inen)
