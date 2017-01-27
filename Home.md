@@ -21,3 +21,4 @@ Tämä on harjoitustyön etusivu
 * [Profiili WillIsHere](https://github.com/tatupaaj/Home/wiki/Herra-WilisHere)
 * [Profiili Kekäläinen](https://github.com/tatupaaj/Home/wiki/Keke-Kek%C3%A4l%C3%A4inen)
 * [Profiili Velhola](https://github.com/tatupaaj/Home/wiki/Dille-Velhola)
+* [Profiili Giruede](https://github.com/tatupaaj/Home/wiki/Herra-Olli-Giruede)
