@@ -17,3 +17,4 @@ Tämä on harjoitustyön etusivu
 * tatupaaj
 * Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
+* [Sidosryhmä](https://github.com/tatupaaj/Home/blob/master/Untitled%20Diagram.png)
