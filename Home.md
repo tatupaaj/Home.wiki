@@ -18,8 +18,8 @@ Tämä on harjoitustyön etusivu
 * Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 * [Sidosryhmä](https://github.com/tatupaaj/Home/blob/master/Untitled%20Diagram.png)
-* [Profiili WillIsHere](https://github.com/tatupaaj/Home/wiki/Herra-WilisHere)
-* [Profiili Kekäläinen](https://github.com/tatupaaj/Home/wiki/Keke-Kek%C3%A4l%C3%A4inen)
-* [Profiili Velhola](https://github.com/tatupaaj/Home/wiki/Dille-Velhola)
-* [Profiili Giruede](https://github.com/tatupaaj/Home/wiki/Herra-Olli-Giruede)
-* [Profiili Pehkonen](https://github.com/tatupaaj/Home/wiki/Profiili-Nalli-Pehkonen)
+* [Profiili As1 WillIsHere](https://github.com/tatupaaj/Home/wiki/Herra-WilisHere)
+* [Profiili OJ1_1 Kekäläinen](https://github.com/tatupaaj/Home/wiki/Keke-Kek%C3%A4l%C3%A4inen)
+* [Profiili OJ1_2 Velhola](https://github.com/tatupaaj/Home/wiki/Dille-Velhola)
+* [Profiili Ver1 Giruede](https://github.com/tatupaaj/Home/wiki/Herra-Olli-Giruede)
+* [Profiili Yrit1 Pehkonen](https://github.com/tatupaaj/Home/wiki/Profiili-Nalli-Pehkonen)
