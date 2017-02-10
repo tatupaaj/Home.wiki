@@ -213,9 +213,9 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Sisään kirjautumisessa ei saa mennä 2 sekunttia pitempään. | Asiakas | Kuka | 
+| REQ00x | Järjestelmän pitää pystyä käsittelemään x määrän käyttäjiä. | Kuormitettavuus | Kuka | 
+| REQ00x | Lomakkeen lähettämisestä täytyy tulla vahvistusviesti sähköpostiin. | Käytettävyys | Kuka | 
 
 ### Luotettavuus?
 
