@@ -58,13 +58,110 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Sidosryhminä on opisekelijat, ohjaajat ja yrittäjät, jotka käyttävät sivuja/palvelua opinnäytetyön arvioimiseen.
+
+### Oppilas 1
+
+![](http://i.dailymail.co.uk/i/pix/2016/05/16/10/34330F3C00000578-0-image-m-68_1463392382945.jpg)
+
+  * Herra WillIsHere
+  * Vaikea oppilas, joka tekee vasta viidennellä vuodellaan opinnäytetyön valmiiksi. 
+  * VOI VOI hänen kanssaan.
+
+Hän opiskelee Insinööriksi. 
+
+
+
+### ryhmä/segmentti: 
+
+Mahdollinen asiakas. Opiskelija, joka arvioi oman työnsä, jos jaksaa...
+
+### Taustaa: 
+
+Harrastaa jalkapalloa eikä keskity koulun käyntiin. Jalkapallo osa syynä opintojen venymiseen viidennelle vuodelle.
+
+
+### Vertainen
+
+![](http://images.performgroup.com/di/library/goal_uk/90/c4/olivier-giroud-arsenal_514m0rqnvji91sctafdrsxmyd.jpg?t=332359355&w=620&h=430)
+
+  * Herra-Olli Giruede
+  * Vertainen, joka on WillIsHeren kaveri ja antaa hänelle nelosen oli työ minkä näköinen tahansa. 
+  * Kyllä kaverin puolia pidetään.
+
+Hän opiskelee myös Insinööriksi, mutta on vuoden myöhempää vuosikurssia. 
+
+
+
+### ryhmä/segmentti: 
+
+Mahdollinen asiakas tulevaisuudessa. Opiskelija, joka arvioi kaverin työn, jos jaksaa...
+
+### Taustaa: 
+
+Harrastaa jalkapalloa eikä keskity koulun käyntiin. Hänelläkin mahdollisesti opinnot venyvät viidennelle vuodelle jalkapallon takia.
+
+
+### Ohjaaja 1
+
+![](https://kinta.tnk.utu.fi/images/ammatteja/opettaja/opettaja.png)
+
+  * Keke Kekäläinen
+  * Ei hallitse tietokoneita kovin hyvin. 
+  * Opetella pitää nykyajan hömpötyksiä, vaikka ei välttämättä jaksaisi.
+
+On valmistunut vuonna keppi ja kivi.
+
+
+
+### ryhmä/segmentti: 
+
+Ohjaaja, joka antaa arvosanan JAMK:in vaatimusten mukaan.
+
+### Taustaa: 
+
+Kohta jäämässä eläkkeelle eikä haluaisi nähdä kovasti vaivaa vaikean järjestelmän oppimiseen.
+
+
+### Ohjaaja 2
+
+![](http://www.reijotelaranta.fi/data/kuvat/cache/opettaja.jpg-300x159.jpg)
+
+  * Dille Velhola
+  * Toivonut jo pitkään lomakkeiden sählöistämistä.
+
+On ollu ties missä erillaisissa IT-alan hommissa hallitse kaiken.
+
+
+
+### ryhmä/segmentti: 
+
+Ohjaaja, joka antaa arvosanan JAMK:in vaatimusten mukaan.
+
+### Taustaa: 
+
+Osaa ja haluaa tehdä sähköisesti lomakkeen.
+
+### Yrittäjä
+
+![](https://upload.wikimedia.org/wikipedia/fi/thumb/6/66/Flemingin_piirros_Bondista.jpg/220px-Flemingin_piirros_Bondista.jpg)
+
+  * Yrittäjä Nalli Pehkonen
+  * Henkilö, jolle opinnäyte työ tehdään. 
+  * Haluaa toimivan ja mahdollisimman hyvän tuotteen, jota voi käyttää.
+
+Toimii Yritys oy:ssä ja haluaa uuden hienon ohjelman tekemään jotakin. 
+
+
+
+### ryhmä/segmentti: 
+
+Käyttäjä, joka antaa oman todennäköisesti käytettävyyden ja toimivuuden kannalta arvion kyseisestä tuotteesta
+
+### Taustaa: 
+
+On tehnyt opinnäytetyö arvostelun joskus paperilla, joka on hänestä tuntunut typerältä. On halukas tekemään sähköisesti arvostelun. Oppii nopeasti uudet järjestelmät.
+
 
 ## Sidosryhmäkuva (Stakeholder map)
 
