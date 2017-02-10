@@ -12,5 +12,5 @@
 # Ei toiminnalliset Vaatimukset
 
 * Sisään kirjautumisessa ei saa mennä 2 sekunttia pitempään. (customer)
-* Jäejestelmän pitää pystyä käsittelemään x määrän käyttäjiä. (Load)
+* Järjestelmän pitää pystyä käsittelemään x määrän käyttäjiä. (Load)
 * Lomakkeen lähettämisestä täytyy tulla vahvistusviesti sähköpostiin. (Usability)
