@@ -111,12 +111,12 @@ incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minim
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-## Arvosanojenantaminen
+### Arvosanojenantaminen
 
 Yleiskuvaus
 Käyttäjä arvostelee ja antaa arvosanan opinnäytetyön tekijälle.
 
-## Kuva
+### Kuva
 
 ![](http://www.picaset.fi/images/kuvitus/Kuvia_painosalista/Itsejaljentava_nettiin.png)
 
@@ -173,12 +173,6 @@ Käyttäjän tiedot on lähetetty tietokantaan ja opinnäytetyön tekijälle. K�
 Järjestelmää käyttää joka vuosi monta opiskelijaa, vertaista, ohjaajaa ja yrittäjää.
 
 ### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
-
-
-
-# Lähde
-
-Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
 
 
 
