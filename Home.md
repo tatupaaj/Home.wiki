@@ -24,3 +24,4 @@ Tämä on harjoitustyön etusivu
 * [Profiili Ver1 Giruede](https://github.com/tatupaaj/Home/wiki/Herra-Olli-Giruede)
 * [Profiili Yrit1 Pehkonen](https://github.com/tatupaaj/Home/wiki/Profiili-Nalli-Pehkonen)
 * [KÄYTTÖTAPAUS](https://github.com/tatupaaj/Home/wiki/Arvosanojenantaminen)
+* [Vaatimuksia](https://github.com/tatupaaj/Home/wiki/Vaatimukset)
