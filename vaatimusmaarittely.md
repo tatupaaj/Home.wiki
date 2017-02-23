@@ -19,24 +19,12 @@
 
 ## Johdatus
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Tilaaja on tilannut suunnittelun järjestelmään, jolla sähköistetään opinnäytetyön arviointi prosessi.
 
 
 ### Palvelukuvaus
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? 
+Asiakkaille pitää tehdä mahdolliseksi, että he voivat tehdä arvioinnin sähköisesti. Asiakas kirjautuu palveluun ja lomake tulee näkyviin. Siihen hän naputtelee arvoinnin ja painaa nappia, jolla se lähettää arvoinnin tietokantaan ja opinnäytetyötä tekevälle tulee asioon näkyviin saatu arvosana. Näin tekevät kaikki arvostelevat henkilöt, jonka jälkeen siitä tulee yhteen veto opiskelijalle ja pääarvioijille.
 
 ### Vaatimusmäärittelytyön tilaaja
 
@@ -48,15 +36,12 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Asiakastarina
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Opiskelija
+
+Opiskelija on saanut työnsä siihen vaiheeseen, että se pitäisi arvioida. Opiskelija ilmoittaa tästä koulutusvastaavalle, joka ilmoittaa ohjaajille ja vertaiselle, että nyt olisi arvioinnin aika. Opiskelija käy arvioimassa oman työnsä. Jonkin aja kuluttua opiskelijalle ilmestyy asioon arvosanat. Sen jälkeen opiskelija jää oottamaan lopullisia arvosanoja.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+
 
 Sidosryhminä on opisekelijat, ohjaajat ja yrittäjät, jotka käyttävät sivuja/palvelua opinnäytetyön arvioimiseen.
 
@@ -177,13 +162,9 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Asiakaspolku (Customer Journey)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+![Opiskelija](https://github.com/tatupaaj/Home/blob/master/Polku.png)
+
+![Yrittäjä](https://github.com/tatupaaj/Home/blob/master/Polku%202.png)
 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
