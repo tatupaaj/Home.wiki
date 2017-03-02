@@ -24,7 +24,7 @@ Tilaaja on tilannut suunnittelun järjestelmään, jolla sähköistetään opinn
 
 ### Palvelukuvaus
 
-Asiakkaille pitää tehdä mahdolliseksi, että he voivat tehdä arvioinnin sähköisesti. Asiakas kirjautuu palveluun ja lomake tulee näkyviin. Siihen hän naputtelee arvoinnin ja painaa nappia, jolla se lähettää arvoinnin tietokantaan ja opinnäytetyötä tekevälle tulee asioon näkyviin saatu arvosana. Näin tekevät kaikki arvostelevat henkilöt, jonka jälkeen siitä tulee yhteen veto opiskelijalle ja pääarvioijille.
+Asiakkaille pitää tehdä mahdolliseksi, että he voivat tehdä arvioinnin sähköisesti. Asiakas kirjautuu palveluun ja lomake tulee näkyviin. Siihen hän naputtelee arvoinnin ja painaa nappia, jolla se lähettää arvoinnin tietokantaan ja opinnäytetyötä tekevälle tulee asioon näkyviin saatu arvosana. Näin tekevät kaikki arvostelevat henkilöt, jonka jälkeen siitä tulee yhteenveto opiskelijalle ja pääarvioijille.
 
 ### Vaatimusmäärittelytyön tilaaja
 
