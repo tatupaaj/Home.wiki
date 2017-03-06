@@ -16,4 +16,5 @@ Tämä on harjoitustyön etusivu
 
 * tatupaaj
 * Versionumero 0.1
+* [Linkki Vaatimusmaarittelyyn](https://github.com/tatupaaj/Home/wiki/vaatimusmaarittely)
 
