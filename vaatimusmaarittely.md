@@ -16,16 +16,7 @@
 * [Palvelun/ohjelmiston arkkitehtuuri]()
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
-..................................................................
-* [Sidosryhmä](https://github.com/tatupaaj/Home/blob/master/Untitled%20Diagram.png)
-* [Profiili As1 WillIsHere](https://github.com/tatupaaj/Home/wiki/Herra-WilisHere)
-* [Profiili OJ1_1 Kekäläinen](https://github.com/tatupaaj/Home/wiki/Keke-Kek%C3%A4l%C3%A4inen)
-* [Profiili OJ1_2 Velhola](https://github.com/tatupaaj/Home/wiki/Dille-Velhola)
-* [Profiili Ver1 Giruede](https://github.com/tatupaaj/Home/wiki/Herra-Olli-Giruede)
-* [Profiili Yrit1 Pehkonen](https://github.com/tatupaaj/Home/wiki/Profiili-Nalli-Pehkonen)
-* [KÄYTTÖTAPAUS](https://github.com/tatupaaj/Home/wiki/Arvosanojenantaminen)
-* [Vaatimuksia](https://github.com/tatupaaj/Home/wiki/Vaatimukset)
-......................................................................
+
 ## Johdatus
 
 Tilaaja on tilannut suunnittelun järjestelmään, jolla sähköistetään opinnäytetyön arviointi prosessi.
@@ -48,11 +39,17 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 Opiskelija
 
 Opiskelija on saanut työnsä siihen vaiheeseen, että se pitäisi arvioida. Opiskelija ilmoittaa tästä koulutusvastaavalle, joka ilmoittaa ohjaajille ja vertaiselle, että nyt olisi arvioinnin aika. Opiskelija käy arvioimassa oman työnsä. Jonkin aja kuluttua opiskelijalle ilmestyy asioon arvosanat. Sen jälkeen opiskelija jää oottamaan lopullisia arvosanoja.
+* [Profiili As1 WillIsHere](https://github.com/tatupaaj/Home/wiki/Herra-WilisHere)
+* [Profiili OJ1_1 Kekäläinen](https://github.com/tatupaaj/Home/wiki/Keke-Kek%C3%A4l%C3%A4inen)
+* [Profiili OJ1_2 Velhola](https://github.com/tatupaaj/Home/wiki/Dille-Velhola)
+* [Profiili Ver1 Giruede](https://github.com/tatupaaj/Home/wiki/Herra-Olli-Giruede)
+* [Profiili Yrit1 Pehkonen](https://github.com/tatupaaj/Home/wiki/Profiili-Nalli-Pehkonen)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 
 Sidosryhminä on opisekelijat, ohjaajat ja yrittäjät, jotka käyttävät sivuja/palvelua opinnäytetyön arvioimiseen.
+* [Sidosryhmä](https://github.com/tatupaaj/Home/blob/master/Untitled%20Diagram.png)
 
 ### Oppilas 1
 
@@ -177,11 +174,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
+* [Vaatimuksia](https://github.com/tatupaaj/Home/wiki/Vaatimukset)
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
@@ -195,6 +188,7 @@ incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minim
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
+* [KÄYTTÖTAPAUS](https://github.com/tatupaaj/Home/wiki/Arvosanojenantaminen)
 
 ### Arvosanojenantaminen
 
