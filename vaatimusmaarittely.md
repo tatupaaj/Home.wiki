@@ -16,7 +16,16 @@
 * [Palvelun/ohjelmiston arkkitehtuuri]()
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
-
+----------------------
+* [Sidosryhmä](https://github.com/tatupaaj/Home/blob/master/Untitled%20Diagram.png)
+* [Profiili As1 WillIsHere](https://github.com/tatupaaj/Home/wiki/Herra-WilisHere)
+* [Profiili OJ1_1 Kekäläinen](https://github.com/tatupaaj/Home/wiki/Keke-Kek%C3%A4l%C3%A4inen)
+* [Profiili OJ1_2 Velhola](https://github.com/tatupaaj/Home/wiki/Dille-Velhola)
+* [Profiili Ver1 Giruede](https://github.com/tatupaaj/Home/wiki/Herra-Olli-Giruede)
+* [Profiili Yrit1 Pehkonen](https://github.com/tatupaaj/Home/wiki/Profiili-Nalli-Pehkonen)
+* [KÄYTTÖTAPAUS](https://github.com/tatupaaj/Home/wiki/Arvosanojenantaminen)
+* [Vaatimuksia](https://github.com/tatupaaj/Home/wiki/Vaatimukset)
+-------------------------------------------------------------------------------------
 ## Johdatus
 
 Tilaaja on tilannut suunnittelun järjestelmään, jolla sähköistetään opinnäytetyön arviointi prosessi.
