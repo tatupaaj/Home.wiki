@@ -53,14 +53,6 @@ Sidosryhminä on opisekelijat, ohjaajat ja yrittäjät, jotka käyttävät sivuj
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
 ![](https://github.com/tatupaaj/Home/blob/master/Untitled%20Diagram.png)
 
 ## Asiakaspolku (Customer Journey)
@@ -68,20 +60,6 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 ![Opiskelija](https://github.com/tatupaaj/Home/blob/master/Polku.png)
 
 ![Yrittäjä](https://github.com/tatupaaj/Home/blob/master/Polku%202.png)
-
-
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-* [Vaatimuksia](https://github.com/tatupaaj/Home/wiki/Vaatimukset)
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
@@ -149,6 +127,19 @@ Käyttäjän tiedot on lähetetty tietokantaan ja opinnäytetyön tekijälle. K�
 Järjestelmää käyttää joka vuosi monta opiskelijaa, vertaista, ohjaajaa ja yrittäjää.
 
 ### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+
+
+## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
+* [Vaatimuksia](https://github.com/tatupaaj/Home/wiki/Vaatimukset)
+
+
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 
 
