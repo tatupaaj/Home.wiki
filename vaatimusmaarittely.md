@@ -207,12 +207,7 @@ Järjestelmää käyttää joka vuosi monta opiskelijaa, vertaista, ohjaajaa ja 
 
 ## Palvelu MockUp-prototyyppi
 
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+[Mockup](https://www.fluidui.com/editor/live/livePreview/cF9iZTVaWE5YVksxRW1oaEhCb3ZTOERwU1pVSDNHSDNSQg==)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
