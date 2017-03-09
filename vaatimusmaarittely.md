@@ -167,42 +167,23 @@ Järjestelmää käyttää joka vuosi monta opiskelijaa, vertaista, ohjaajaa ja 
 |:-:|:-:|:-:|:-:|
 | REQ00x | Sisään kirjautumisessa ei saa mennä 2 sekunttia pitempään. | Asiakas | Kuka | 
 | REQ00x | Järjestelmän pitää pystyä käsittelemään x määrän käyttäjiä. | Kuormitettavuus | Kuka | 
-| REQ00x |  | Käytettävyys | Kuka | 
+| REQ00x | Lomaketietojen pitää toimia joka palvelimella | Käytettävyys | Kuka | 
 
 
 ### Suorituskyky? (Performance)
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Sisään kirjautumisessa ei saa mennä 2 sekunttia pitempään. | Asiakas | Kuka | 
-| REQ00x | Järjestelmän pitää pystyä käsittelemään x määrän käyttäjiä. | Kuormitettavuus | Kuka | 
+| REQ00x | Pitää olla ruuhkanhallinta kunnossa | Asiakas | Kuka | 
+| REQ00x |  | Kuormitettavuus | Kuka | 
 | REQ00x |  | Käytettävyys | Kuka | 
-
-### Luotettavuus?
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 
 
 ### Tietoturva?
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | Yrittäjän salasana tulee koululta | Tietoturva | Kuka vastaa | 
+| REQ01x | Opiskelijat käyttävät koulun ilmoittamiaan käyttäjätietoja, sisään kirjautumiseen | Tietoturva | Kuka vastaa | 
 
-### Käytettävyys
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
@@ -212,9 +193,7 @@ Järjestelmää käyttää joka vuosi monta opiskelijaa, vertaista, ohjaajaa ja 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Käyttää hyväkseen valmiita järjestelmiä kuten asio, jossa opiskelija näkee arvosanansa.
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
@@ -282,22 +261,3 @@ ER-kaavio
 
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
-
-
-
-### Dokumentit, standardit ja lähteet
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
-
-*Lähteet*
-
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
