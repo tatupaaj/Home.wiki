@@ -62,6 +62,10 @@ Sidosryhminä on opisekelijat, ohjaajat ja yrittäjät, jotka käyttävät sivuj
 ![Yrittäjä](https://github.com/tatupaaj/Home/blob/master/Polku%202.png)
 
 
+## Touchpoint
+
+![]()
+
 ## Yleiset käyttötapaukset (General Use Cases)
 * [KÄYTTÖTAPAUS](https://github.com/tatupaaj/Home/wiki/Arvosanojenantaminen)
 
