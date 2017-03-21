@@ -200,6 +200,8 @@ Käyttää hyväkseen valmiita järjestelmiä kuten asio, jossa opiskelija näke
 
 ### Testattavuus
 
+[Testi1](https://github.com/tatupaaj/Home/wiki/Testi1)
+
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
