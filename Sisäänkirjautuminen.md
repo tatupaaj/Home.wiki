@@ -1,6 +1,6 @@
 ## Sisäänkirjautuminen
 
-![](http://www.picaset.fi/images/kuvitus/Kuvia_painosalista/Itsejaljentava_nettiin.png)
+![](http://papunet.net/sites/papunet.net/files/kuvapankki/Avain1_vari.jpg)
 
 ### Yleiskuvaus
 Käyttäjä kirjautuu palveluun.
