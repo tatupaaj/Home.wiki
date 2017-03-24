@@ -5,7 +5,7 @@ Käyttäjä arvostelee ja antaa arvosanan opinnäytetyön tekijälle.
 
 ![](http://www.picaset.fi/images/kuvitus/Kuvia_painosalista/Itsejaljentava_nettiin.png)
 
-###Laatija
+### Laatija
 
   * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
