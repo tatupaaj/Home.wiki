@@ -1,9 +1,10 @@
 ## Sisäänkirjautuminen
 
-Yleiskuvaus
+![](http://www.picaset.fi/images/kuvitus/Kuvia_painosalista/Itsejaljentava_nettiin.png)
+
+### Yleiskuvaus
 Käyttäjä kirjautuu palveluun.
 
-![](http://www.picaset.fi/images/kuvitus/Kuvia_painosalista/Itsejaljentava_nettiin.png)
 
 ### Laatija
 
