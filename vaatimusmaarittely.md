@@ -57,11 +57,7 @@ Sidosryhminä on opisekelijat, ohjaajat ja yrittäjät, jotka käyttävät sivuj
 Yleiskuvaus
 Käyttäjä arvostelee ja antaa arvosanan opinnäytetyön tekijälle.
 
-### Kuva
-
 ![](http://www.picaset.fi/images/kuvitus/Kuvia_painosalista/Itsejaljentava_nettiin.png)
-
-Alkuperäinen lähde: wikipedia.org
 
 ###Laatija	Kirjataan laatijan nimi.
 
@@ -69,7 +65,7 @@ Alkuperäinen lähde: wikipedia.org
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
   * Esim. Arvosanan antamisen prosessi.
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
   * Opiskelija	Asiakas	Luku- ja kirjoitusoikeudet
   * Vertainen	Käyttäjä/Asiakas järjestelmä	Luku- ja kirjoitusoikeudet
@@ -109,15 +105,11 @@ Käyttäjän tiedot on lähetetty tietokantaan ja opinnäytetyön tekijälle. K�
   * JAMK:in ulkopuolisen täytyy pyytää Koululta vaadittava tunnukset.
   * Opiskelijalla, vertaisella ja ohjaajalla on jo koulun tunnukset, joita voidaan käyttää.	
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 
-Järjestelmää käyttää joka vuosi monta opiskelijaa, vertaista, ohjaajaa ja yrittäjää.
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+Järjestelmä, jota käyttää joka vuosi monta opiskelijaa, vertaista, ohjaajaa ja yrittäjää.
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-* [Vaatimuksia](https://github.com/tatupaaj/Home/wiki/Vaatimukset)
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
