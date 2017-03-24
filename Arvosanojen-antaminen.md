@@ -1,4 +1,4 @@
-## Arvosanojenantaminen
+## Arvosanojen antaminen
 
 Yleiskuvaus
 Käyttäjä arvostelee ja antaa arvosanan opinnäytetyön tekijälle.
