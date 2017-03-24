@@ -3,19 +3,15 @@
 Yleiskuvaus
 Käyttäjä arvostelee ja antaa arvosanan opinnäytetyön tekijälle.
 
-## Kuva
-
 ![](http://www.picaset.fi/images/kuvitus/Kuvia_painosalista/Itsejaljentava_nettiin.png)
 
-Alkuperäinen lähde: wikipedia.org
-
-###Laatija	Kirjataan laatijan nimi.
+###Laatija
 
   * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
   * Esim. Arvosanan antamisen prosessi.
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
   * Opiskelija	Asiakas	Luku- ja kirjoitusoikeudet
   * Vertainen	Käyttäjä/Asiakas järjestelmä	Luku- ja kirjoitusoikeudet
@@ -55,14 +51,6 @@ Käyttäjän tiedot on lähetetty tietokantaan ja opinnäytetyön tekijälle. K�
   * JAMK:in ulkopuolisen täytyy pyytää Koululta vaadittava tunnukset.
   * Opiskelijalla, vertaisella ja ohjaajalla on jo koulun tunnukset, joita voidaan käyttää.	
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 
 Järjestelmää käyttää joka vuosi monta opiskelijaa, vertaista, ohjaajaa ja yrittäjää.
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
-
-
-
-# Lähde
-
-Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
