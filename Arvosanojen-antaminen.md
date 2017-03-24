@@ -1,9 +1,10 @@
 ## Arvosanojen antaminen
 
-Yleiskuvaus
+![](http://www.picaset.fi/images/kuvitus/Kuvia_painosalista/Itsejaljentava_nettiin.png)
+
+### Yleiskuvaus
 Käyttäjä arvostelee ja antaa arvosanan opinnäytetyön tekijälle.
 
-![](http://www.picaset.fi/images/kuvitus/Kuvia_painosalista/Itsejaljentava_nettiin.png)
 
 ### Laatija
 
