@@ -115,13 +115,13 @@ Käyttää hyväkseen valmiita järjestelmiä kuten asio, jossa opiskelija näke
 
 ### Testattavuus
 
-[Testi1](https://github.com/tatupaaj/Home/wiki/Testi1)
+
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+|:-:|:-:|
+| TES01 | [Lomaketietojen testaus](https://github.com/tatupaaj/Home/wiki/Lomaketietojen-testaus) | 
+| TES02 | Vaatimus? |  
+| TES03 | Vaatimus? |  
+| TES04 | Vaatimus? | 
+| TES05 | Vaatimus? | 
 
