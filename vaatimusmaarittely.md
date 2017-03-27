@@ -11,11 +11,11 @@ Asiakkaille pitää tehdä mahdolliseksi, että he voivat tehdä arvioinnin säh
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
+Karo
 
 ### Vaatimusmäärittelyn toimittaja
 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Tatu Paajanen
 
 ## Asiakastarina
 
@@ -107,8 +107,8 @@ Käyttää hyväkseen valmiita järjestelmiä kuten asio, jossa opiskelija näke
 | Ominaisuus | Prioriteetti | 
 | :-: | :-: |
 | [Ominaisuus 1](https://github.com/tatupaaj/Home/wiki/Arviointi-lomake) | Tärkee |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| [Ominaisuus 2](https://github.com/tatupaaj/Home/wiki/Turvallinen-sis%C3%A4%C3%A4nkirjautuminen) | Tärkee |
+| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | |
 
 
 # Testauksen vaatimukset (Testing requirements)
