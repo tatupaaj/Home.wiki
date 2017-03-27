@@ -28,24 +28,23 @@ Käyttäjä arvostelee ja antaa arvosanan opinnäytetyön tekijälle.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Arvostelija syöttää tiedot ja jatkaa eteenpäin sisäänkirjautumista.
-  * 2	Järjestelmä tarkistaa tunnusten oikeellisuuden (muodollinen tarkistus).
-  * 3	Järjestelmä hakee tunnusten oikeustiedot järjestelmän tietojärjestelmästä. Järjestelmä vertailee tietoja.
+  * 1	Arvostelija antaa arvosanat lomakkeessa oleviin kohtiin.
+  * 2	Järjestelmä tarkistaa että kaikkiin kohtiin on annettu arvosana (muodollinen tarkistus).
+  * 3	Käyttäjä on valmis lähettämään arvosanat tietokantaan.
 (P1)
-  * 4	Antaa käyttäjän kirjautua sivuille.
-  * 5	Käyttäjälle tulee tunnusten mukaan oikeanlainen lomake, jonka hän täyttää
-  * 6   Kyttäjä hyväksyy antamansa tiedot, jonka jälkeen hän lähtettää ne valmis painikkeen kautta tietokantaan.
+  * 4	Lähettää arvosanat.
+  * 5	Kirjautuu ulos.
 
 ### Poikkeukset
  
    * P1	
 
-P1 Järjestelmä ilmoittaa käyttäjälle, että tunnuksissa on eroja. Järjestelmä pyytää käyttäjän syöttämään tunnukset uudelleen. Jos ei vieläkään toimi on painike, josta voidaan antaa käyttäjälle uudet tunnukset.
+P1 Käyttäjä ei halua lähettää arvosano ilmoittaa käyttäjälle, että hän ei ole antanut arvosanaa kaikkiin kohtiin.
 	
 	
 ### Lopputulos	
 
-Käyttäjän tiedot on lähetetty tietokantaan ja opinnäytetyön tekijälle. Käyttäjälle lähetetään vahvistus sähköpostiin tietoje tallennuksesta.
+Käyttäjän tiedot on lähetetty tietokantaan ja opinnäytetyön tekijälle. Käyttäjälle lähetetään vahvistus sähköpostiin tietojen tallennuksesta.
 
 ### Muut vaatimukset
 
@@ -54,4 +53,4 @@ Käyttäjän tiedot on lähetetty tietokantaan ja opinnäytetyön tekijälle. K�
 
 ### Käyttötiheys
 
-Järjestelmää käyttää joka vuosi monta opiskelijaa, vertaista, ohjaajaa ja yrittäjää.
+Järjestelmää käyttää, joka vuosi monta eri opiskelijaa, vertaista, ohjaajaa ja yrittäjää.
