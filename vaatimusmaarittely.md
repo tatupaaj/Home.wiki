@@ -61,30 +61,37 @@ Sidosryhminä on opisekelijat, ohjaajat ja yrittäjät, jotka käyttävät sivuj
 | REQ002 | Lomakkeen lähettämisestä täytyy tulla vahvistusviesti sähköpostiin. | Mikä osa-alue | Kuka vastaa | 
 | REQ003 | Opiskelijalle pitää tulla asioon numerot muiden lomakkeiden arvioista. | Mikä osa-alue | Kuka vastaa | 
 | REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
+| REQ006 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ007 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ008 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
+| REQ009 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ010 | Vaatimus? | Mikä osa-alue | Kuka vastaa |   
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Sisään kirjautumisessa ei saa mennä 2 sekunttia pitempään. | Asiakas | Kuka | 
-| REQ00x | Järjestelmän pitää pystyä käsittelemään x määrän käyttäjiä. | Kuormitettavuus | Kuka | 
-| REQ00x | Lomaketietojen pitää toimia joka palvelimella | Käytettävyys | Kuka | 
+| REQ00 | Sisään kirjautumisessa ei saa mennä 2 sekunttia pitempään. | Asiakas | Kuka | 
+| REQ01 | Järjestelmän pitää pystyä käsittelemään x määrän käyttäjiä. | Kuormitettavuus | Kuka | 
+| REQ02 | Lomaketietojen pitää toimia joka palvelimella | Käytettävyys | Kuka | 
+| REQ03 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ04 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 
 ### Suorituskyky? (Performance)
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Pitää olla ruuhkanhallinta kunnossa | Asiakas | Kuka | 
-| REQ00x |  | Kuormitettavuus | Kuka | 
-| REQ00x |  | Käytettävyys | Kuka | 
+| REQ00 | Pitää olla ruuhkanhallinta kunnossa | Kuormitettavuus | Kuka | 
+| REQ01 | Kirjautumiseen ei saa mennä 2 s pidempään | nopeus | Kuka | 
+
 
 
 ### Tietoturva?
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Yrittäjän salasana tulee koululta | Tietoturva | Kuka vastaa | 
-| REQ01x | Opiskelijat käyttävät koulun ilmoittamiaan käyttäjätietoja, sisään kirjautumiseen | Tietoturva | Kuka vastaa | 
+| REQ00 | Yrittäjän salasana tulee koululta | Tietoturva | Kuka vastaa | 
+| REQ01 | Opiskelijat käyttävät koulun ilmoittamiaan käyttäjätietoja, sisään kirjautumiseen | Tietoturva | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
@@ -117,9 +124,3 @@ Käyttää hyväkseen valmiita järjestelmiä kuten asio, jossa opiskelija näke
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
