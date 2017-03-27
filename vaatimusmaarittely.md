@@ -75,7 +75,7 @@ Sidosryhminä on opisekelijat, ohjaajat ja yrittäjät, jotka käyttävät sivuj
 |:-:|:-:|
 | REQ00 | Sisään kirjautumisessa ei saa mennä 2 sekunttia pitempään. |  
 | REQ01 | Järjestelmän pitää pystyä käsittelemään x määrän käyttäjiä. |
-| REQ02 | Lomaketietojen pitää toimia joka palvelimella | 
+| REQ02 | Lomaketietojen pitää toimia yleisimillä selaimilla | 
 | REQ03 | Kielivaihtoehtoina suomi, ruotsi, englanti |
 | REQ04 | päivitystoimenpiteet eivät saa katkaista palvelun toimintaa | 
 
@@ -84,7 +84,7 @@ Sidosryhminä on opisekelijat, ohjaajat ja yrittäjät, jotka käyttävät sivuj
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | REQ00 | Pitää olla ruuhkanhallinta kunnossa |
-| REQ01 | Kirjautumiseen ei saa mennä 2 s pidempään |
+| REQ01 | Kirjautumiseen ei saa mennä 2s pidempään |
 
 
 
@@ -115,13 +115,11 @@ Käyttää hyväkseen valmiita järjestelmiä kuten asio, jossa opiskelija näke
 
 ### Testattavuus
 
-
-
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | TES01 | [Lomaketietojen testaus](https://github.com/tatupaaj/Home/wiki/Lomaketietojen-testaus) | 
-| TES02 | Vaatimus? |  
-| TES03 | Vaatimus? |  
-| TES04 | Vaatimus? | 
-| TES05 | Vaatimus? | 
+| TES02 | [Oikea keskiarvo](https://github.com/tatupaaj/Home/wiki/Oikea-keskiarvo) |  
+| TES03 | [Toimivuus eri selaimella](https://github.com/tatupaaj/Home/wiki/Toimivuus-eri-selaimella) |  
+| TES04 | [Kirjautuu 2s sisään](https://github.com/tatupaaj/Home/wiki/Kirjautuu-2s-sis%C3%A4%C3%A4n) | 
+| TES05 | [Kielet kunnossa](https://github.com/tatupaaj/Home/wiki/Kielet-kunnossa) | 
 
