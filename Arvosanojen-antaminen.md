@@ -31,7 +31,7 @@ Käyttäjä arvostelee ja antaa arvosanan opinnäytetyön tekijälle.
   * 1	Arvostelija antaa arvosanat lomakkeessa oleviin kohtiin.
   * 2	Järjestelmä tarkistaa että kaikkiin kohtiin on annettu arvosana (muodollinen tarkistus).
   * 3	Käyttäjä on valmis lähettämään arvosanat tietokantaan.
-(P1)
+*(P1)
   * 4	Lähettää arvosanat.
   * 5	Kirjautuu ulos.
 
