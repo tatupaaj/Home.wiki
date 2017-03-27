@@ -80,7 +80,7 @@ Sidosryhminä on opisekelijat, ohjaajat ja yrittäjät, jotka käyttävät sivuj
 
 
 ### Suorituskyky? (Performance)
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | REQ00 | Pitää olla ruuhkanhallinta kunnossa |
 | REQ01 | Kirjautumiseen ei saa mennä 2 s pidempään |
