@@ -50,7 +50,7 @@ Sidosryhminä on opisekelijat, ohjaajat ja yrittäjät, jotka käyttävät sivuj
 ![](https://github.com/tatupaaj/Home/blob/master/touchpoint.JPG)
 
 ## Yleiset käyttötapaukset (General Use Cases)
-* [KÄYTTÖTAPAUS1](https://github.com/tatupaaj/Home/wiki/Arvosanojenantaminen)
+* [KÄYTTÖTAPAUS1](https://github.com/tatupaaj/Home/wiki/Arvosanojen-antaminen)
 * [KÄYTTÖTAPAUS2](https://github.com/tatupaaj/Home/wiki/Sis%C3%A4%C3%A4nkirjautuminen)
 
 
