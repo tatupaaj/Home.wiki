@@ -117,7 +117,7 @@ Käyttää hyväkseen valmiita järjestelmiä kuten asio, jossa opiskelija näke
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | TES01 | [Lomaketietojen testaus](https://github.com/tatupaaj/Home/wiki/Lomaketietojen-testaus) | 
 | TES02 | Vaatimus? |  
