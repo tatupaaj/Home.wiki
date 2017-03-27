@@ -108,7 +108,7 @@ Käyttää hyväkseen valmiita järjestelmiä kuten asio, jossa opiskelija näke
 | :-: | :-: |
 | [Ominaisuus 1](https://github.com/tatupaaj/Home/wiki/Arviointi-lomake) | Tärkee |
 | [Ominaisuus 2](https://github.com/tatupaaj/Home/wiki/Turvallinen-sis%C3%A4%C3%A4nkirjautuminen) | Tärkee |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | |
+| [Ominaisuus 3](https://github.com/tatupaaj/Home/wiki/Tietojen-v%C3%A4liaikainen-tallentaminen) | Matala |
 
 
 # Testauksen vaatimukset (Testing requirements)
