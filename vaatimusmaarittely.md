@@ -23,6 +23,7 @@ Opiskelija
 
 Opiskelija on saanut työnsä siihen vaiheeseen, että se pitäisi arvioida. Opiskelija ilmoittaa tästä koulutusvastaavalle, joka ilmoittaa ohjaajille ja vertaiselle, että nyt olisi arvioinnin aika. Opiskelija käy arvioimassa oman työnsä. Jonkin aja kuluttua opiskelijalle ilmestyy asioon arvosanat. Sen jälkeen opiskelija jää oottamaan lopullisia arvosanoja.
 * [Profiili As1 WillIsHere](https://github.com/tatupaaj/Home/wiki/Herra-WilisHere)
+* [Profiili AS2 Töttöröö](https://github.com/tatupaaj/Home/wiki/Opiskelija2)
 * [Profiili OJ1_1 Kekäläinen](https://github.com/tatupaaj/Home/wiki/Keke-Kek%C3%A4l%C3%A4inen)
 * [Profiili OJ1_2 Velhola](https://github.com/tatupaaj/Home/wiki/Dille-Velhola)
 * [Profiili Ver1 Giruede](https://github.com/tatupaaj/Home/wiki/Herra-Olli-Giruede)
